@@ -11,10 +11,10 @@ marks the package private and declares no executable. The
 [revised README](examples/line-tally/README.md) runs the script from source
 and shows the expected count for an input containing blank lines.
 
-## Try it on your project
+## Try your first review
 
 You need Git, Python 3.8 or later and one of the four agent clients. These shell
-commands target macOS and Linux. From the directory where you keep your tools:
+commands target macOS and Linux. Run them from the directory where you keep your tools.
 
 ```sh
 git clone https://github.com/vergneauf/project-documentarian.git
@@ -24,14 +24,23 @@ python3 install.py claude
 
 Replace `claude` with `codex`, `antigravity` or `opencode` for another client.
 The installer prints `Ready:` followed by the personal agent file it installed.
-Open a fresh session in **the repository you want to document** and ask:
+If you use a custom client profile, see the [installation guide](docs/installation.md).
 
-> Use project-documentarian to review the README quickstart for a first-time user.
-> Run the example if possible. Report the first step that fails, the evidence
-> and a correction. Keep this pass read-only.
+To try a review with a known result, use Node.js 22 or later and run
+`cd examples/line-tally` from the checkout. Start a fresh session in that directory.
+Use the name **`project_documentarian`** for Codex or **`project-documentarian`**
+for the other clients. Try this prompt in Claude Code.
 
-In Codex, spell the role **`project_documentarian`**. For an editing pass, ask
-the agent to apply the correction and run the revised example.
+> Use project-documentarian to review the setup in before.md for someone with a
+> source checkout. Check it against package.json, run the example in README.md,
+> and report the correction and observed output in chat.
+
+The review should explain that the package is private and has no npm executable.
+The local command `node tally.mjs checklist.txt` prints `2` for the file the example creates.
+
+For your own project, start a fresh session in **the repository you want to
+document**, name the guide and describe what its reader needs to do. For an
+editing pass, ask the agent to apply the correction and run the revised example.
 
 ## What to ask for
 
