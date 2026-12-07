@@ -47,3 +47,7 @@ The assistant works with the permissions of its host client. Its handoff should
 identify what it actually checked and any steps that still need a maintainer.
 
 [Installation and troubleshooting](docs/installation.md) · [Contributing and local checks](CONTRIBUTING.md)
+
+## License
+
+Project Documentarian is licensed under the [Apache License, Version 2.0](LICENSE).
