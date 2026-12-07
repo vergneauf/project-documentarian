@@ -1,0 +1,6 @@
+{
+  "name": "line-tally",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" }
+}
